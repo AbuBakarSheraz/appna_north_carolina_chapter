@@ -7,7 +7,7 @@ export const events = [
     location: " Terrace Downtown Raleigh - 225 S Wilmington St, 2nd Floor, Raleigh, NC 27601",
     image: "/future_events/holiday_dinner.png",
     images: [
-      { src: "/holiday_dinner.png", alt: "APPNA NC Holiday Dinner flyer" },
+      { src: "/future_events/holiday_dinner.png", alt: "APPNA NC Holiday Dinner flyer" },
     ],
     description: "A festive evening celebration with families and community members, promoting unity, cultural connection, and shared values.",
     featured: true,
