@@ -215,7 +215,7 @@ export default function HolidayDinnerPage() {
 
           <div className="relative overflow-hidden rounded-2xl border border-line shadow-xl">
             <Image
-              src="/future_events/Holiday_Dinner.png"
+              src="/future_events/holiday_dinner.png"
               alt="APPNA NC Holiday Dinner celebration"
               width={1000}
               height={1400}

@@ -5,7 +5,7 @@ export const events = [
     date: "Saturday, December 26, 2026",
     href: "/upcoming_events/holiday_dinner",
     location: " Terrace Downtown Raleigh - 225 S Wilmington St, 2nd Floor, Raleigh, NC 27601",
-    image: "/future_events/Holiday_Dinner.png",
+    image: "/future_events/holiday_dinner.png",
     images: [
       { src: "/holiday_dinner.png", alt: "APPNA NC Holiday Dinner flyer" },
     ],
