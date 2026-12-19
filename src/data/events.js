@@ -1,14 +1,13 @@
 export const events = [
-  {
-    title: "APPNA NC Annual Banquet, Entertainment & CME 2026",
-    date: "Saturday, October 10, 2026",
-    href: "/upcoming_events/annual_banquet",
-    location: "North Carolina",
-    image: "/future_events/Annual_Banquet.png",
+ 
+    {
+    title: "APPNA NC Holiday Dinner",
+    date: "Saturday, December 26, 2026",
+    href: "/upcoming_events/holiday_dinner",
+    location: " Terrace Downtown Raleigh - 225 S Wilmington St, 2nd Floor, Raleigh, NC 27601",
+    image: "/future_events/Holiday_Dinner.png",
     images: [
-      { src: "/annual_banquet.png", alt: "APPNA NC Annual Banquet, Entertainment & CME 2026 flyer" },
-      { src: "/concert.jpg", alt: "Amanat Ali concert image for the APPNA NC Annual Banquet" },
-      { src: "/bazar.jpg", alt: "APPNA NC Bazaar image for the Annual Banquet" },
+      { src: "/holiday_dinner.png", alt: "APPNA NC Holiday Dinner flyer" },
     ],
     description: "A festive evening celebration with families and community members, promoting unity, cultural connection, and shared values.",
     featured: true,

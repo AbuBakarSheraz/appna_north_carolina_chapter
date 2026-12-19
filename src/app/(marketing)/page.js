@@ -29,9 +29,9 @@ export default function Home() {
             <h1 className="mt-3 font-display text-5xl font-medium leading-[1.02] tracking-[-0.03em] text-white sm:text-6xl lg:text-7xl">APPNA North Carolina</h1>
             <p className="mt-5 max-w-2xl text-base leading-7 text-white/85 sm:text-lg">Association of Physicians of Pakistani Descent of North America, North Carolina Chapter</p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <ActionLink href="https://www.hashammalik.com/p320528024" target="_blank">Annual Banquet Images</ActionLink>
+              <ActionLink href="/events" target="_blank">APPNA NC Holiday Dinner Tickets</ActionLink>
               <ActionLink href="/cme">CME Form</ActionLink>
-              <ActionLink href="/register" variant="secondary">Join Us</ActionLink>
+              <ActionLink href="/register" className="font-accent text-sm font-semibold uppercase tracking-[0.08em] text-white underline decoration-appna-accent underline-offset-4 transition hover:text-appna-accent-light">Join Us</ActionLink>
               <Link href="/sponsorship_proposal" className="font-accent text-sm font-semibold uppercase tracking-[0.08em] text-white underline decoration-appna-accent underline-offset-4 transition hover:text-appna-accent-light">Become a Sponsor</Link>
             </div>
           </div>

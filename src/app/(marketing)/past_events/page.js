@@ -26,6 +26,20 @@ const pastEvents = [
     image: "/past_events/pickleBall_poster.jpeg",
     description: "An informal evening gathering bringing together physicians and healthcare professionals to connect, network, and build meaningful relationships in a relaxed and welcoming environment.",
   },
+   {
+    title: "APPNA NC Annual Banquet, Entertainment & CME 2026",
+    date: "Saturday, October 10, 2026",
+    href: "/upcoming_events/annual_banquet",
+    location: "North Carolina",
+    image: "/future_events/Annual_Banquet.png",
+    images: [
+      { src: "/annual_banquet.png", alt: "APPNA NC Annual Banquet, Entertainment & CME 2026 flyer" },
+      { src: "/concert.jpg", alt: "Amanat Ali concert image for the APPNA NC Annual Banquet" },
+      { src: "/bazar.jpg", alt: "APPNA NC Bazaar image for the Annual Banquet" },
+    ],
+    description: "A festive evening celebration with families and community members, promoting unity, cultural connection, and shared values.",
+    featured: true,
+  },
 ];
 
 // Edit this line to restyle every event card
