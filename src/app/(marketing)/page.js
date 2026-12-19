@@ -58,7 +58,7 @@ export default function Home() {
             <h3 className="mt-3 font-display text-3xl font-medium leading-tight text-appna-maroon-dark">{featuredEvent.title}</h3>
             <p className="mt-4 text-sm leading-6 text-appna-ink-soft">{featuredEvent.description}</p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <ActionLink href="https://www.hashammalik.com/p320528024" target="_blank">Annual Banquet Images</ActionLink>
+              {/*<ActionLink href="https://www.hashammalik.com/p320528024" target="_blank">Annual Banquet Images</ActionLink>*/}
               <ActionLink href={featuredEvent.href} variant="secondary">Details</ActionLink>
               <ActionLink href="/sponsorship_proposal" variant="secondary">Sponsor</ActionLink>
               <ActionLink href="/vendor_registration" variant="secondary">Vendor</ActionLink>
